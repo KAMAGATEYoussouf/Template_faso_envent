@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival de Musique Traditionnelle</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🎉 EventsBF</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="login.html" id="auth-link">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="event-detail" class="page active">
+        <div class="container">
+            <div class="form-container" style="max-width: 800px;">
+                <h2>Festival de Musique Traditionnelle</h2>
+                <div class="event-image" style="margin: 1rem 0;">
+                    📅 Festival de Musique Traditionnelle
+                </div>
+                <p><strong>Description:</strong> Un festival célébrant la richesse musicale du Burkina Faso avec des artistes locaux et internationaux.</p>
+                <p><strong>Date:</strong> Du 15/09/2024 au 17/09/2024</p>
+                <p><strong>Ville:</strong> Ouagadougou</p>
+                <p><strong>Prix:</strong> 5 000 FCFA</p>
+                <div style="margin-top: 2rem;">
+                    <button class="btn" onclick="reserveEvent(1)">Réserver maintenant</button>
+                    <a href="index.html" class="btn btn-secondary" style="margin-left: 1rem;">Retour</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 EventsBF. Tous droits réservés. Made in Burkina Faso 🇧🇫</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+</body>
+</html>

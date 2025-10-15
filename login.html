@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🎉 EventsBF</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="login.html" id="auth-link" class="active">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="login" class="page active">
+        <div class="container">
+            <div class="form-container">
+                <h2>Connexion</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Mot de passe</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn">Se connecter</button>
+                    <p style="margin-top: 1rem; text-align: center;">
+                        Pas encore de compte ? 
+                        <a href="register.html" style="color: #e74c3c;">S'inscrire</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 EventsBF. Tous droits réservés. Made in Burkina Faso 🇧🇫</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', handleLogin);
+    </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exposition d'Art Contemporain</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🎉 EventsBF</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="login.html" id="auth-link">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="event-detail" class="page active">
+        <div class="container">
+            <div class="form-container" style="max-width: 800px;">
+                <h2>Exposition d'Art Contemporain</h2>
+                <div class="event-image" style="margin: 1rem 0;">
+                    📅 Exposition d'Art Contemporain
+                </div>
+                <p><strong>Description:</strong> Découvrez les œuvres d'artistes burkinabè contemporains.</p>
+                <p><strong>Date:</strong> Du 01/10/2024 au 15/10/2024</p>
+                <p><strong>Ville:</strong> Koudougou</p>
+                <p><strong>Prix:</strong> 1 000 FCFA</p>
+                <div style="margin-top: 2rem;">
+                    <button class="btn" onclick="reserveEvent(3)">Réserver maintenant</button>
+                    <a href="index.html" class="btn btn-secondary" style="margin-left: 1rem;">Retour</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 EventsBF. Tous droits réservés. Made in Burkina Faso 🇧🇫</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+</body>
+</html>

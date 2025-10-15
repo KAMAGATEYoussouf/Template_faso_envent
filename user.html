@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord Utilisateur</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🎉 EventsBF</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="user.html" id="auth-link" class="active">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="user-dashboard" class="page active">
+        <div class="container">
+            <div class="dashboard">
+                <div class="sidebar">
+                    <h3>Mon Dashboard</h3>
+                    <ul class="sidebar-menu">
+                        <li><a href="#" class="active">Mes Réservations</a></li>
+                        <li><a href="#" onclick="logout()">Déconnexion</a></li>
+                    </ul>
+                </div>
+                <div class="main-content">
+                    <h2>Bienvenue <span id="user-name">Utilisateur</span></h2>
+                    <p>Voici votre tableau de bord personnel où vous pouvez gérer vos réservations d'événements.</p>
+                    
+                    <h3>Mes Réservations</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Événement</th>
+                                <th>Date</th>
+                                <th>Ville</th>
+                                <th>Prix</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Festival de Jazz</td>
+                                <td>15 Sept 2024</td>
+                                <td>Ouagadougou</td>
+                                <td>5,000 FCFA</td>
+                                <td><span class="status-active">Confirmée</span></td>
+                            </tr>
+                            <tr>
+                                <td>Conférence Tech</td>
+                                <td>20 Sept 2024</td>
+                                <td>Bobo-Dioulasso</td>
+                                <td>2,000 FCFA</td>
+                                <td><span class="status-active">Confirmée</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 EventsBF. Tous droits réservés. Made in Burkina Faso 🇧🇫</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+</body>
+</html>

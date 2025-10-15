@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord Admin</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🎉 EventsBF</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="admin.html" id="auth-link" class="active">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="admin-dashboard" class="page active">
+        <div class="container">
+            <div class="dashboard">
+                <div class="sidebar">
+                    <h3>Administration</h3>
+                    <ul class="sidebar-menu">
+                        <li><a href="#" onclick="showAdminSection('events')" class="admin-menu-link active">Événements</a></li>
+                        <li><a href="#" onclick="showAdminSection('cities')" class="admin-menu-link">Villes</a></li>
+                        <li><a href="#" onclick="logout()">Déconnexion</a></li>
+                    </ul>
+                </div>
+                <div class="main-content">
+                    <div id="admin-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                            <h2>Gestion des Événements</h2>
+                            <button class="btn" onclick="showAddEventModal()">Ajouter un événement</button>
+                        </div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Titre</th>
+                                    <th>Ville</th>
+                                    <th>Date début</th>
+                                    <th>Prix</th>
+                                    <th>Statut</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Festival de Musique Traditionnelle</td>
+                                    <td>Ouagadougou</td>
+                                    <td>15/09/2024</td>
+                                    <td>5 000 FCFA</td>
+                                    <td><span class="status-active">Actif</span></td>
+                                    <td>
+                                        <button class="btn btn-secondary" style="margin-right: 0.5rem;" onclick="editEvent(1)">Modifier</button>
+                                        <button class="btn" style="background: #e74c3c;" onclick="toggleEventStatus(1)">Désactiver</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Conférence Tech Innovation</td>
+                                    <td>Bobo-Dioulasso</td>
+                                    <td>20/09/2024</td>
+                                    <td>2 000 FCFA</td>
+                                    <td><span class="status-active">Actif</span></td>
+                                    <td>
+                                        <button class="btn btn-secondary" style="margin-right: 0.5rem;" onclick="editEvent(2)">Modifier</button>
+                                        <button class="btn" style="background: #e74c3c;" onclick="toggleEventStatus(2)">Désactiver</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Exposition d'Art Contemporain</td>
+                                    <td>Koudougou</td>
+                                    <td>01/10/2024</td>
+                                    <td>1 000 FCFA</td>
+                                    <td><span class="status-active">Actif</span></td>
+                                    <td>
+                                        <button class="btn btn-secondary" style="margin-right: 0.5rem;" onclick="editEvent(3)">Modifier</button>
+                                        <button class="btn" style="background: #e74c3c;" onclick="toggleEventStatus(3)">Désactiver</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 EventsBF. Tous droits réservés. Made in Burkina Faso 🇧🇫</p>
+        </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+</body>
+</html>
